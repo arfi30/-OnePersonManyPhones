@@ -1,0 +1,3 @@
+# train.py and generator.py only (not needed to run the detector).
+-r requirements.txt
+faker==40.69.0

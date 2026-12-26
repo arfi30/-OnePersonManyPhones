@@ -1,0 +1,5 @@
+# run.py: CPU only, Python 3.9 or newer.
+networkx==3.2.1
+lightgbm==4.5.0
+numpy==1.26.4; python_version < "3.12"
+numpy==2.2.6; python_version >= "3.12"

@@ -69,3 +69,9 @@ declared in `testcases/README.md` on its own line starting `Attack family:` · i
   and slightly changed names). Format only; your test set needs 5,000 rows.
 * `template/`: a repository you can copy, with a baseline `run.py` that links exact matches on device, SIM or account.
   Any ring that changes one identifier escapes it.
+
+## Completed submission
+
+See [submission/README.md](submission/README.md) for the detector, test set, assumptions, and reports.
+
+\n

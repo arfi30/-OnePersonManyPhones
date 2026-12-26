@@ -1,0 +1,11 @@
+# private generator truth: never part of the submission, never given to run.py
+generator/
+__pycache__/
+scores.csv
+rings.json
+scores_rules_final.csv
+validation_scores.csv
+validation_rings.json
+.tmp_alt/
+.tmp_checker/
+.tmp_truth/
